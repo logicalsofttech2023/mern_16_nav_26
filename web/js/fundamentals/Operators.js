@@ -55,6 +55,34 @@ let b3 = 20;
 a3 += b3; // a3 = a3 + b3
 console.log(a3)
 
+let a = 10;
+let b = 20;
+
+let a1 = ++a;
+++a1;//12
+++a1;//13
+++a1;//14
+++a1;//15
+a1++ // 15 => after inc ++1 =16;
+a1++ // 16 => after inc ++1 =17;
+console.log("a1:",a1)//17
+
+let a3 = a1; //17
+console.log("a3",a3)//17
+
+
+let a4 = a1++; // 17 =after inc:18=>store variable in 17++
+console.log("a4 =>",a4) // 17
+
+a1++; // 18 after inc 19
+console.log("a1=>",a1) //19
+
+let a5 = ++a1; //=> ++1 = 20;
+console.log("a5:" ,a5) //20
+
+
+
+
 let a4 = 10;
 let b4 = 20;
 a4 -= b4; // a4 = a4 - b4
