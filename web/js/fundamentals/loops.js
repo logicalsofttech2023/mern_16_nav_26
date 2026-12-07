@@ -13,6 +13,7 @@ for(let x =10;x>0;x--){
 let name = "ravi verma";
 console.log(name.length)
 console.log("==================>")
+
 for(let x =0;x<name.length;x++){
   console.log("name keys :",name[x])
 }
