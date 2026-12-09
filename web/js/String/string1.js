@@ -9,6 +9,7 @@ let name = "ajay verma";
 // for(let x = 0; x<name.length;x++){
 //     console.log("name =>",name[x])
 // }
+
 console.log(` my name : ${name}`)
 
 // 2) charAt()
