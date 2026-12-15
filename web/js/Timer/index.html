@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <style>
+        body{
+            background-color: lightpink;
+            height: 100vh;
+
+        }
+        .form{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 300px;
+            height: 200px;
+            border-radius: 20px;
+            background-color: gold;
+        }
+        .group{
+            display: flex;
+            flex-direction: column;
+            
+        }
+        .group input{
+            padding: 10px;
+            border-radius: 10px;
+        }
+        .group input:focus{
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid red;
+        }
+
+    </style>
+  </head>
+  <body>
+    <h2 style="text-align: center;border: 1px solid black; padding: 10px; border-radius: 10px;">Login page</h2>
+    <div class="form">
+        <form >
+            <div class="group">
+                <label>Email</label>
+                <input type="email" placeholder="Enter Your Email">
+            </div>
+            <div class="group">
+                <label>Password</label>
+                <input type="password" placeholder="Enter Your Password">
+            </div>
+            <div class="group">
+                <button id="login" >Submit</button>
+            </div>
+        </form>
+       
+    </div>
+    <script>
+        let l = document.getElementById("login")
+        l.addEventListener("click",login)
+        // setTimeout(login,5000)
+      function login(){
+         console.log("function call")
+              alert("Login successfull")
+            
+      }
+    </script>
+  </body>
+</html>

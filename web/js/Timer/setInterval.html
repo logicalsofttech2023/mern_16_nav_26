@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>JavaScript Timers</h1>
+<h2>The setInterval() and clearInterval() Methods</h2>
+
+<h2 id="demo">Clock : </h2>
+<button onclick="stopClock()">Stop Clock</button>
+
+<script>
+// Store the interval ID in a variable
+const myInterval = setInterval(showTime, 1000);
+
+function showTime() {
+  const date = new Date();
+  let text = date.toLocaleTimeString(); // date store = text
+  let demo = document.getElementById("demo"); // h2 store in = demo
+  demo.innerHTML = "Clock : " + text;
+}
+
+// Function to stop the interval
+function stopClock() {
+  clearInterval(myInterval);
+}
+</script>
+
+</body>
+</html>
