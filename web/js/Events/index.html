@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events || JS</title>
+  </head>
+  <style>
+    .box1{
+        width: 200px;
+        height: 200px;
+        border:1px solid green;
+        cursor: pointer;
+    
+    }
+  </style>
+  <body>
+    <h2>Js Events</h2>
+    <button onclick="handleClick()">Click</button>
+ <hr>
+ <br>
+    <div class="container">
+        <div onmousemove="handleMouseEnter(event)" class="box1">
+
+        </div>
+    </div>
+
+<form>
+    <label>Email</label>
+    <input onkeydown="keyDown(event)" type="email" placeholder="Enter your email ">
+    <lable>Password</lable>
+    <input type="password" placeholder="Enter Your Password">
+    <button type="submit">submit</button>
+</form>
+
+
+<br>
+<br>
+<hr>
+<!-- listner -->
+
+<button id="add">Add</button>
+<button id="remove">Remove</button>
+
+
+
+    <script>
+      let count =1;
+let add = document.getElementById("add")
+let remove = document.getElementById("remove")
+
+//  event listner method 
+
+add.addEventListener("click",()=>{
+  
+  console.log("current count =>",count++)
+  alert("add Num")
+})
+
+remove.addEventListener("click",()=>{
+ console.log("current count =>",count--)
+  alert("Remove Num")
+})
+
+
+
+      function handleClick() {
+        console.log("button click");
+        alert("button clicked");
+      }
+
+      function handleMouseEnter(event){
+        console.log("event" ,event)
+    
+         const x = event.offsetX;
+      const y = event.offsetY;
+     let result= `Coordinates: X: ${x}, Y: ${y}`;
+     console.log("result=>",result)
+      }
+
+    //    
+    function keyDown(event){
+console.log("key down =",event.key)
+    }
+     
+    </script>
+    <!-- <script src="script.js"></script> -->
+  </body>
+</html>

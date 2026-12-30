@@ -60,8 +60,12 @@ const rgpv = new College(
 // );
 
 // Call the methods on each college object
+
 rgpv.exam("Aarav", "11:00am", "Digital Electronics");
 
-rgpv.collegeFunction("New Year Party", "11:00am",500);
+rgpv.collegeFunction("New Year Party", "11:00am", 500);
+
+
+
 // oct.collegeFunction("Tech Fest", "2:00pm", 250);
 // lnct.exam("Priya", "10:30am", "Data Structures");

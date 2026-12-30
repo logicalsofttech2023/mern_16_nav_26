@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM</title>
+  </head>
+  <body>
+    <h2 id="title">Html dom</h2>
+    <p class="my_ptag">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, nobis?
+    </p>
+
+    <ul id="fruits">
+      <li id="My_list">Apple</li>
+      // 1 and Apple
+      <li id="My_list">Banana</li>
+      // 2 and Banana
+      <li id="My_list">Orange</li>
+      <li id="My_list">Papaya</li>
+      <li id="mango">mango</li>
+    </ul>
+
+    <!-- img -->
+
+
+    <img width="300" height="300" id="myImage" src="https://images.unsplash.com/photo-1797618643255-ef65ae0ebd01?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="" />
+
+    <button onclick="handleClick()">click</button>
+
+    <script>
+      //   function handleClick() {
+      //     alert("button click");
+      //     let title = document.querySelector(".my_ptag");
+      //     console.log("title :", title); // <h2 id="title">Html dom </h2>
+      //     title.innerHTML = "Lets test my web";
+      //     title.style.backgroundColor = "red";
+      //     title.style.padding = "10px";
+      //   }
+
+      //  or all list update
+
+      function handleClick() {
+        let list = document.querySelectorAll("#My_list"); // []
+        // 1. Put (item, idx) in the right order
+        list.forEach((item, idx) => {
+          // 2. Use capital HTML in innerHTML
+          item.innerHTML = `${idx + 1} and ${item.textContent}`;
+
+          console.log("item =>", item);
+        });
+      }
+
+      //  create element
+      // 1. Create the element
+      const button = document.createElement("button");
+
+      console.log("button create =>", button);
+
+      // 2. Configure its content, attributes, and styling
+      button.textContent = "Add to cart";
+      button.id = "submit-btn";
+      button.className = "btn-primary";
+
+      // 3. Attach it to the visible page (DOM)
+      document.body.appendChild(button);
+
+      //   remove element  ul
+      const list = document.getElementById("fruits"); // ul
+
+      console.log("fruits ul pick :", list);
+
+      const item = document.getElementById("mango");
+      console.log("mango pick form ul inside li =>", item);
+      const removed = list.removeChild(item);
+
+      // 1. Create a new <li> element
+      const newItem = document.createElement("li"); // new li crate
+      newItem.textContent = "kiwi"; // <li> kiwi</li>
+
+      // 2. Append it to the end of the <ul>
+      list.appendChild(newItem);
+
+
+
+    //    img
+    document.getElementById("myImage").src = "https://images.unsplash.com/photo-1797720101742-fb5f836cb2ec?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D";
+    </script>
+  </body>
+</html>

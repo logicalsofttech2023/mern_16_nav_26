@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User show</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.23.0/axios.js" integrity="sha512-n98cxZvhZqNycuacii4JZ9bG1lWr0H1yOhVkjS9zerP/2qxiKhG+AH6+3thjw8GEGJmXJK7304/snGyGmVQ7Hw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+<body>
+    <h2>User || List</h2>
+
+
+    <script type="module">
+
+        async function userFetch() {
+            try {
+                const response = await axios.get('https://dummyjson.com/users');
+                console.log("response =>", response?.data?.users);
+            } catch (error) {
+                console.log("error =>", error.message);
+            }
+        }
+
+        userFetch();
+    </script>
+</body>
+</html>
